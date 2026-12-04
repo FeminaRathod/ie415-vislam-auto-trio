@@ -142,3 +142,13 @@ Raw video is excluded (GitHub caps files at 100 MB). The repository carries the
 IMU streams, timestamps, manifests, calibration, marker survey and all results,
 which is everything needed to re-run the estimator. Video is in the dataset
 archive submitted alongside this repository.
+
+### Raw recordings
+
+All six source videos (ChArUco calibration plus the five experiment runs) are here:
+https://drive.google.com/drive/folders/1bKIc3oO6UkCqRHIlUb72ZwB_7ffzzKnJ
+
+They are excluded from this repository because GitHub caps files at 100 MB.
+Everything else needed to re-run the estimator - IMU streams, frame timestamps,
+manifests, calibration, marker survey and results - is in the repository and in
+the dataset archive.
