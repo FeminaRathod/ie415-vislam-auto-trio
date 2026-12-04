@@ -1,0 +1,8 @@
+# Waypoints (taped floor crosses) - GROUND TRUTH. Room frame, metres.
+# z left BLANK on purpose -> horizontal error only.
+# t_s filled per run from the app Markers tab frame slider, middle of each pause.
+name,x,y,z,t_s,yaw_deg
+WP0,0.604,0.604,,,
+WP1,3.624,0.604,,,
+WP2,3.624,2.416,,,
+WP3,0.604,2.416,,,

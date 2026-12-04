@@ -1,0 +1,15 @@
+name: E1_simple_run1
+experiment: E1
+date: ''
+operator: Femina Rathod
+phone: OPPO F27 Pro+ 5G (CPH2643)
+conditions: see logbook
+route: WP0-WP1-WP2-WP3-WP0
+calibration: ../../calibration/camera.json
+survey: ../../room/marker_survey.csv
+time_offset_s: 0.472
+relocalization_map: null
+camera_height_m: 1.4
+notes: ''
+synthetic: false
+source: C:\IE415\ie415_vislam\stage\20261203_014624

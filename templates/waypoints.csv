@@ -1,0 +1,11 @@
+# Waypoints (taped floor crosses) - GROUND TRUTH for one run. Copy into the run folder.
+# x,y: measured cross position in the room frame (m). z: leave BLANK -> horizontal error only.
+# t_s: camera time (seconds from the first video frame) while standing still on the cross.
+#      Read it from the app's Markers tab frame slider (the caption shows t), at the middle of the pause.
+# yaw_deg (optional): direction the camera faced, measured from +x toward +y.
+name,x,y,z,t_s,yaw_deg
+WP0,,,,,
+WP1,,,,,
+WP2,,,,,
+WP3,,,,,
+WP4,,,,,

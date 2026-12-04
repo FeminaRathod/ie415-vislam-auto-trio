@@ -1,0 +1,14 @@
+# Marker survey - GROUND TRUTH. Copy to data/room/marker_survey.csv and fill in.
+# Room frame: origin at the chosen floor corner, x along one wall, y along the other, z up. Metres.
+# x,y,z = centre of the black square. nx,ny,nz = unit vector OUT of the marker face, into the room
+# (on the wall y=0 facing the room: 0,1,0). size_m = MEASURED black-square side after printing.
+# Measure each coordinate twice; note the tape uncertainty (about 0.01-0.02 m) in the report.
+id,size_m,x,y,z,nx,ny,nz,wall,notes
+0,0.160,,,,0,1,0,south,
+1,0.160,,,,0,1,0,south,
+2,0.160,,,,0,1,0,south,
+3,0.160,,,,0,-1,0,north,
+4,0.160,,,,0,-1,0,north,
+5,0.160,,,,0,-1,0,north,
+6,0.160,,,,1,0,0,west,
+7,0.160,,,,1,0,0,west,

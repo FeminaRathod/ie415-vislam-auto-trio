@@ -1,0 +1,183 @@
+{
+  "run": "E5_difficult_run1",
+  "mode": "anchored",
+  "synthetic": false,
+  "map_source": "survey",
+  "frontend": {
+    "n_frames": 1766,
+    "time_offset_s": 0.472,
+    "time_offset_refined_s": 0.47650000000000003,
+    "R_cam_imu": [
+      [
+        -0.013870926517505672,
+        -0.999400531643495,
+        -0.03172025769512076
+      ],
+      [
+        -0.9997535751300981,
+        0.013311991808167787,
+        0.017764568350684896
+      ],
+      [
+        -0.017331659243501333,
+        0.03195885205695217,
+        -0.9993389041576782
+      ]
+    ],
+    "R_cam_imu_source": "estimated (VO vs gyro rotations)",
+    "R_cam_imu_fit": {
+      "pairs_used": 67,
+      "median_residual_deg": 0.5395237126716388,
+      "rms_residual_deg": 0.8308721177157911
+    },
+    "imu_usable": true,
+    "vo_methods": {
+      "gyro-rotation + 2-point translation": 241,
+      "rotation-only": 120,
+      "low-parallax": 150
+    },
+    "gyro_bias": [
+      0.001108615304511278,
+      -0.00043731200000000025,
+      -0.0035284774135338356
+    ],
+    "gyro_bias_window_std": 0.01666133890365379,
+    "rejected_detections": {
+      "too_small": 0,
+      "reproj": 637,
+      "pnp_failed": 0
+    },
+    "timings": {
+      "marker_detection_s": 13.87,
+      "visual_odometry_s": 10.09,
+      "imu_s": 16.77,
+      "frontend_total_s": 55.31
+    },
+    "vo_edges": 511,
+    "vo_failed": 391,
+    "vo_low_parallax": 270,
+    "vo_imu_rotation_disagreement_deg_median": 0.13922001044705512
+  },
+  "frames": 1766,
+  "frames_with_detection": 671,
+  "detections_total": 765,
+  "detections_per_marker": {
+    "0": 57,
+    "1": 384,
+    "2": 21,
+    "3": 151,
+    "4": 8,
+    "5": 144
+  },
+  "graph": {
+    "mode": "anchored",
+    "success": false,
+    "message": "The maximum number of function evaluations is exceeded.",
+    "nfev": 756,
+    "cost_initial": 54401587.19508308,
+    "cost_final": 265.88316114840467,
+    "whitened_rms_initial": {
+      "vo_rot": 0.04598709916843814,
+      "vo_trans": 1.280006319975748e-13,
+      "imu_rot": 1.8435787923259084e-12,
+      "accel_speed": 0.5766645266507894,
+      "speed_smooth": 0.0,
+      "speed_prior": 0.0,
+      "gravity": 0.30522518805363785,
+      "marker": 276.70902454179907
+    },
+    "whitened_rms_final": {
+      "vo_rot": 0.04810691083657298,
+      "vo_trans": 0.10910812640715196,
+      "imu_rot": 0.19500269849071353,
+      "accel_speed": 0.08031938257691873,
+      "speed_smooth": 0.0728706840628228,
+      "speed_prior": 0.1409781215385457,
+      "gravity": 0.2277445742575747,
+      "marker": 0.5928259249878464
+    },
+    "keyframes": 512,
+    "edges": 511,
+    "free_markers": 0,
+    "fixed_markers": 6,
+    "marker_observations": 203,
+    "marker_observations_used": 191,
+    "outliers_dropped": [
+      {
+        "t": 23.858207,
+        "id": 3,
+        "chi2": 42.2,
+        "stage": "chi2"
+      },
+      {
+        "t": 24.092383,
+        "id": 2,
+        "chi2": 35.1,
+        "stage": "chi2"
+      },
+      {
+        "t": 24.092383,
+        "id": 3,
+        "chi2": 68.6,
+        "stage": "chi2"
+      },
+      {
+        "t": 24.928214,
+        "id": 3,
+        "chi2": 110.0,
+        "stage": "chi2"
+      },
+      {
+        "t": 25.528975000000003,
+        "id": 3,
+        "chi2": 82.1,
+        "stage": "chi2"
+      },
+      {
+        "t": 25.528975000000003,
+        "id": 2,
+        "chi2": 24.7,
+        "stage": "chi2"
+      },
+      {
+        "t": 25.729825,
+        "id": 2,
+        "chi2": 23.4,
+        "stage": "chi2"
+      },
+      {
+        "t": 25.829803000000002,
+        "id": 2,
+        "chi2": 26.5,
+        "stage": "chi2"
+      },
+      {
+        "t": 45.277813,
+        "id": 5,
+        "chi2": 26.8,
+        "stage": "chi2"
+      },
+      {
+        "t": 47.282735,
+        "id": 5,
+        "chi2": 61.2,
+        "stage": "chi2"
+      },
+      {
+        "t": 47.483138000000004,
+        "id": 5,
+        "chi2": 166.9,
+        "stage": "chi2"
+      },
+      {
+        "t": 50.490521,
+        "id": 5,
+        "chi2": 25.0,
+        "stage": "chi2"
+      }
+    ],
+    "speed_mean_mps": 0.4400175856941207,
+    "optimisation_s": 66.46
+  },
+  "total_runtime_s": 66.67
+}

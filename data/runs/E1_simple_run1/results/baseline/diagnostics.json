@@ -1,0 +1,112 @@
+{
+  "run": "E1_simple_run1",
+  "mode": "baseline",
+  "synthetic": false,
+  "map_source": null,
+  "frontend": {
+    "n_frames": 1450,
+    "time_offset_s": 0.472,
+    "time_offset_refined_s": 0.4615,
+    "R_cam_imu": [
+      [
+        0.016207444146313008,
+        -0.9927288940764969,
+        -0.11927557008834651
+      ],
+      [
+        -0.9993804163908914,
+        -0.019811316121497183,
+        0.029091151367787258
+      ],
+      [
+        -0.031242632549347428,
+        0.11873017568920734,
+        -0.9924349063249419
+      ]
+    ],
+    "R_cam_imu_source": "estimated (VO vs gyro rotations)",
+    "R_cam_imu_fit": {
+      "pairs_used": 20,
+      "median_residual_deg": 0.16480558095305195,
+      "rms_residual_deg": 0.2445115099689687
+    },
+    "imu_usable": true,
+    "vo_methods": {
+      "gyro-rotation + 2-point translation": 116,
+      "rotation-only": 97,
+      "low-parallax": 171
+    },
+    "gyro_bias": [
+      0.0012106203233082714,
+      -0.0027686089812030052,
+      -0.0019491227894736804
+    ],
+    "gyro_bias_window_std": 0.017955240336698177,
+    "rejected_detections": {
+      "too_small": 1,
+      "reproj": 229,
+      "pnp_failed": 0
+    },
+    "timings": {
+      "marker_detection_s": 10.65,
+      "visual_odometry_s": 7.72,
+      "imu_s": 11.39,
+      "frontend_total_s": 39.04
+    },
+    "vo_edges": 384,
+    "vo_failed": 287,
+    "vo_low_parallax": 268,
+    "vo_imu_rotation_disagreement_deg_median": 0.15458842796277888
+  },
+  "frames": 1450,
+  "frames_with_detection": 323,
+  "detections_total": 403,
+  "detections_per_marker": {
+    "0": 24,
+    "1": 42,
+    "2": 81,
+    "3": 150,
+    "4": 10,
+    "5": 96
+  },
+  "graph": {
+    "mode": "baseline",
+    "success": true,
+    "message": "The maximum number of function evaluations is exceeded.",
+    "nfev": 240,
+    "cost_initial": 192.76657460019854,
+    "cost_final": 18.57900740087066,
+    "whitened_rms_initial": {
+      "vo_rot": 0.046801516543514186,
+      "vo_trans": 5.633345630377323e-14,
+      "imu_rot": 1.9697139087317867e-12,
+      "accel_speed": 1.0780367149304129,
+      "speed_smooth": 0.0,
+      "speed_prior": 0.0,
+      "scale_gauge": 0.0,
+      "gravity": 0.48788673675882477,
+      "prior": 0.0
+    },
+    "whitened_rms_final": {
+      "vo_rot": 0.0362902864590475,
+      "vo_trans": 0.0033453620924316645,
+      "imu_rot": 0.07526370555279006,
+      "accel_speed": 0.022803805374643552,
+      "speed_smooth": 0.07374848091788605,
+      "speed_prior": 0.02346265367806338,
+      "scale_gauge": 0.002335689340937641,
+      "gravity": 0.157051803724831,
+      "prior": 0.0036084371110259735
+    },
+    "keyframes": 385,
+    "edges": 384,
+    "free_markers": 0,
+    "fixed_markers": 0,
+    "marker_observations": 0,
+    "marker_observations_used": 0,
+    "outliers_dropped": [],
+    "speed_mean_mps": 0.5008601449966338,
+    "optimisation_s": 16.43
+  },
+  "total_runtime_s": 55.81
+}

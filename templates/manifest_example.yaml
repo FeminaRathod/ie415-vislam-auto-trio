@@ -1,0 +1,15 @@
+# Written automatically by tools/import_recording.py; edit the descriptive fields.
+name: E2_markerloss_run1
+experiment: E2                 # E1 simple | E2 marker-loss | E3 closed-loop | E4 repeat | E5 difficult
+date: '2026-11-04'
+operator: Purvi Nakum
+phone: <model>
+conditions: lights on, normal pace, blank east wall for ~12 s
+route: WP0 -> WP1 -> WP2 (east wall, no markers) -> WP3
+calibration: ../../calibration/camera.json
+survey: ../../room/marker_survey.csv
+time_offset_s: 0.004           # from tools/check_recording.py --save
+relocalization_map: null       # E4 only: ../E1_simple_run1/results/slam/markers_room.json
+camera_height_m: 1.4
+notes: ''
+synthetic: false

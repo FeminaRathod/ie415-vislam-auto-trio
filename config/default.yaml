@@ -1,0 +1,53 @@
+# IE415 Visual-Inertial SLAM with Fiducial Landmark Anchors - default configuration.
+# Every run records the full config it used (results/<mode>/config_used.yaml), so a
+# result can always be traced back to its settings.
+#
+# Units: metres, seconds, radians, pixels unless stated otherwise.
+
+markers:
+  dictionary: DICT_4X4_50        # OpenCV predefined dictionary name
+  default_size_m: 0.16           # used when a marker id is not in the survey / map
+  detect_every_n_frames: 1       # 1 = detect markers on every frame
+  min_side_px: 25                # reject detections smaller than this (unreliable corners)
+  max_reproj_px: 2.0             # reject PnP solutions with worse corner reprojection error
+  ambiguity_ratio: 1.5           # IPPE: if err(2nd solution) / err(best) < this -> "ambiguous"
+
+vo:
+  width: 640                     # frames are downscaled to this width for tracking
+  max_features: 400
+  min_features: 80               # re-detect when fewer tracks survive
+  kf_min_disp_px: 20.0           # new keyframe when median track displacement exceeds this
+  kf_max_dt_s: 0.6               # ... or when this much time has passed (if anything moved)
+  kf_min_dt_s: 0.08
+  min_inliers: 30                # fewer essential-matrix inliers -> VO edge marked failed
+  min_parallax_px: 3.0           # gyro-compensated parallax below this -> no usable translation
+  timing_tolerance_s: 0.002      # residual camera-IMU timing error allowed for in that test
+
+imu:
+  time_offset_s: null            # t_imu = t_cam + delta. null -> read manifest, else 0
+  R_cam_imu: null                # 3x3 list; null -> estimate from data (VO vs gyro rotations)
+  gravity_window_s: 0.25         # accelerometer averaged over +- this around each keyframe
+  bias_window_s: 1.0             # length of the stillest window used for gyro bias
+
+graph:
+  nominal_speed_mps: 0.5         # initial guess for walking speed; baseline scale gauge
+  sigma_vo_rot: 0.02             # rad
+  sigma_vo_trans_min: 0.02       # m
+  sigma_vo_trans_rel: 0.15       # fraction of the nominal segment length
+  sigma_still_trans: 0.10        # m, low-parallax edges: "probably barely moved"
+  sigma_imu_rot: 0.01            # rad (+ 0.01 rad per second of integration)
+  sigma_gravity: 0.08            # unit-vector difference (~rad)
+  use_accel_speed: true          # accelerometer constrains speed changes between segments
+  sigma_accel_dv: 0.08           # m/s, per segment pair (covers accel bias and tilt leakage)
+  sigma_speed_smooth: 0.5        # m/s change allowed between consecutive segments
+  sigma_speed_prior: 1.0         # m/s, very weak pull toward nominal speed
+  sigma_marker_rot: 0.03         # rad
+  sigma_marker_rot_ambiguous: 1.0
+  sigma_marker_depth_per_m2: 0.01   # depth sigma = this * d^2
+  sigma_marker_lateral_per_m: 0.004 # lateral sigma = this * d
+  sigma_first_pose: 0.001        # gauge prior on the first pose (baseline and slam modes)
+  outlier_chi2: 22.46            # chi-square(6 dof, 0.999); marker factors above are dropped
+  max_nfev: 60                   # per re-linearisation round
+
+evaluation:
+  revisit_gap_s: 5.0             # a marker seen again after this gap counts as a re-visit (loop closure)

@@ -1,0 +1,2 @@
+run_name,experiment,date,time,operator,route,lighting,walking_speed,markers_visible_notes,shakes_ok,file_names,problems,notes
+E1_simple_run1,E1,,,,rectangle WP0-WP1-WP2-WP3-WP0,all lights on,normal,,yes,,,

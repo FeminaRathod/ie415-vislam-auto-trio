@@ -1,0 +1,206 @@
+{
+  "run": "E5_difficult_run1",
+  "experiment": "E5",
+  "synthetic": false,
+  "modes": {
+    "baseline": {
+      "keyframes": 512,
+      "alignment": "Sim(3) on waypoints (baseline best case)",
+      "alignment_scale": 0.737,
+      "error_dims": "horizontal (x, y)",
+      "waypoints": [
+        {
+          "name": "WP0",
+          "t_s": 7.88,
+          "err_m": 0.9629
+        },
+        {
+          "name": "WP1",
+          "t_s": 19.14,
+          "err_m": 0.647
+        },
+        {
+          "name": "WP2",
+          "t_s": 30.29,
+          "err_m": 0.7111
+        },
+        {
+          "name": "WP3",
+          "t_s": 39.51,
+          "err_m": 1.0105
+        },
+        {
+          "name": "WP0_end",
+          "t_s": 52.98,
+          "err_m": 1.0009
+        }
+      ],
+      "rmse_m": 0.8803,
+      "mean_err_m": 0.8665,
+      "max_err_m": 1.0105,
+      "endpoint_err_m": 1.0009,
+      "path_length_m": 9.664,
+      "drift_per_m": 0.1036,
+      "sim3_scale_needed": 0.737,
+      "revisit_discrepancy_m": {
+        "1": 1.8263,
+        "0": 1.8531
+      },
+      "revisit_discrepancy_max_m": 1.8531,
+      "runtime_s": 64.83,
+      "optimiser_converged": true,
+      "outliers_dropped": 0
+    },
+    "slam": {
+      "keyframes": 512,
+      "alignment": "SE(3) on 6 surveyed markers",
+      "alignment_scale": 1.0,
+      "error_dims": "horizontal (x, y)",
+      "waypoints": [
+        {
+          "name": "WP0",
+          "t_s": 7.88,
+          "err_m": 1.5292
+        },
+        {
+          "name": "WP1",
+          "t_s": 19.14,
+          "err_m": 0.3905
+        },
+        {
+          "name": "WP2",
+          "t_s": 30.29,
+          "err_m": 1.0444
+        },
+        {
+          "name": "WP3",
+          "t_s": 39.51,
+          "err_m": 0.484
+        },
+        {
+          "name": "WP0_end",
+          "t_s": 52.98,
+          "err_m": 1.5459
+        }
+      ],
+      "rmse_m": 1.1141,
+      "mean_err_m": 0.9988,
+      "max_err_m": 1.5459,
+      "endpoint_err_m": 1.5459,
+      "path_length_m": 9.664,
+      "drift_per_m": 0.16,
+      "sim3_scale_needed": 0.6841,
+      "marker_err_m": {
+        "0": 0.2811,
+        "1": 0.6335,
+        "2": 0.839,
+        "3": 0.9749,
+        "4": 0.0906,
+        "5": 1.0226
+      },
+      "marker_err_mean_m": 0.6403,
+      "revisit_discrepancy_m": {
+        "1": 0.0013,
+        "0": 0.0085
+      },
+      "revisit_discrepancy_max_m": 0.0085,
+      "marker_residual_trans_m_mean": 0.0034,
+      "marker_residual_rot_deg_mean": 1.717,
+      "marker_observations_rejected": 6,
+      "runtime_s": 143.64,
+      "optimiser_converged": false,
+      "outliers_dropped": 6
+    },
+    "anchored": {
+      "keyframes": 512,
+      "alignment": "none (map in room frame)",
+      "alignment_scale": 1.0,
+      "error_dims": "horizontal (x, y)",
+      "waypoints": [
+        {
+          "name": "WP0",
+          "t_s": 7.88,
+          "err_m": 0.4538
+        },
+        {
+          "name": "WP1",
+          "t_s": 19.14,
+          "err_m": 0.7901
+        },
+        {
+          "name": "WP2",
+          "t_s": 30.29,
+          "err_m": 0.7585
+        },
+        {
+          "name": "WP3",
+          "t_s": 39.51,
+          "err_m": 0.8897
+        },
+        {
+          "name": "WP0_end",
+          "t_s": 52.98,
+          "err_m": 0.4611
+        }
+      ],
+      "rmse_m": 0.6942,
+      "mean_err_m": 0.6706,
+      "max_err_m": 0.8897,
+      "endpoint_err_m": 0.4611,
+      "path_length_m": 9.664,
+      "drift_per_m": 0.0477,
+      "sim3_scale_needed": 0.9844,
+      "revisit_discrepancy_m": {
+        "1": 0.0013,
+        "0": 0.1484
+      },
+      "revisit_discrepancy_max_m": 0.1484,
+      "marker_residual_trans_m_mean": 0.0128,
+      "marker_residual_rot_deg_mean": 2.304,
+      "marker_observations_rejected": 12,
+      "relocalization": {
+        "map_source": "survey",
+        "map_markers": 6,
+        "map_markers_recognised": 6,
+        "time_to_first_mapped_marker_s": 0.0,
+        "success": true
+      },
+      "runtime_s": 66.67,
+      "optimiser_converged": false,
+      "outliers_dropped": 12
+    }
+  },
+  "detection": {
+    "frames": 1766,
+    "frames_with_detection": 671,
+    "detection_rate": 0.38,
+    "mean_detections_per_frame": 0.433,
+    "ambiguous_fraction": 0.0458,
+    "mean_reproj_px": 0.695,
+    "per_marker": {
+      "0": 57,
+      "1": 384,
+      "2": 21,
+      "3": 151,
+      "4": 8,
+      "5": 144
+    },
+    "marker_free_intervals": [
+      {
+        "t_start": 16.87,
+        "t_end": 23.82,
+        "duration_s": 6.95
+      },
+      {
+        "t_start": 31.48,
+        "t_end": 35.25,
+        "duration_s": 3.78
+      },
+      {
+        "t_start": 36.02,
+        "t_end": 45.11,
+        "duration_s": 9.09
+      }
+    ]
+  }
+}

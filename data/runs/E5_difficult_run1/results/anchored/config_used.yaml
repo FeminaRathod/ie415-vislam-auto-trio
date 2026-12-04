@@ -1,0 +1,43 @@
+markers:
+  dictionary: DICT_4X4_50
+  default_size_m: 0.16
+  detect_every_n_frames: 1
+  min_side_px: 25
+  max_reproj_px: 2.0
+  ambiguity_ratio: 1.5
+vo:
+  width: 640
+  max_features: 400
+  min_features: 80
+  kf_min_disp_px: 20.0
+  kf_max_dt_s: 0.6
+  kf_min_dt_s: 0.08
+  min_inliers: 30
+  min_parallax_px: 3.0
+  timing_tolerance_s: 0.002
+imu:
+  time_offset_s: null
+  R_cam_imu: null
+  gravity_window_s: 0.25
+  bias_window_s: 1.0
+graph:
+  nominal_speed_mps: 0.5
+  sigma_vo_rot: 0.02
+  sigma_vo_trans_min: 0.02
+  sigma_vo_trans_rel: 0.15
+  sigma_still_trans: 0.1
+  sigma_imu_rot: 0.01
+  sigma_gravity: 0.08
+  use_accel_speed: true
+  sigma_accel_dv: 0.08
+  sigma_speed_smooth: 0.5
+  sigma_speed_prior: 1.0
+  sigma_marker_rot: 0.03
+  sigma_marker_rot_ambiguous: 1.0
+  sigma_marker_depth_per_m2: 0.01
+  sigma_marker_lateral_per_m: 0.004
+  sigma_first_pose: 0.001
+  outlier_chi2: 22.46
+  max_nfev: 60
+evaluation:
+  revisit_gap_s: 5.0

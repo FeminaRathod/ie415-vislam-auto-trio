@@ -1,0 +1,4 @@
+run,experiment,mode,rmse_m,mean_err_m,max_err_m,endpoint_err_m,drift_per_m,heading_err_deg_mean,marker_err_mean_m,revisit_discrepancy_max_m,alignment_scale,sim3_scale_needed,runtime_s,alignment
+E3_loop_run1,E3,baseline,1.6733,1.6339,2.1685,1.229,0.0636,,,1.9509,0.4037,0.4037,146.65,Sim(3) on waypoints (baseline best case)
+E3_loop_run1,E3,slam,2.2556,2.1023,3.1351,2.3288,0.1205,,0.5232,0.0867,1.0,0.8208,184.69,SE(3) on 6 surveyed markers
+E3_loop_run1,E3,anchored,2.4843,2.2291,3.6862,2.7551,0.1425,,,0.228,1.0,0.5669,105.35,none (map in room frame)

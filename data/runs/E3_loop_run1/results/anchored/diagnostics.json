@@ -1,0 +1,369 @@
+{
+  "run": "E3_loop_run1",
+  "mode": "anchored",
+  "synthetic": false,
+  "map_source": "survey",
+  "frontend": {
+    "n_frames": 3036,
+    "time_offset_s": 0.472,
+    "time_offset_refined_s": 0.43,
+    "R_cam_imu": [
+      [
+        -0.19834574010624328,
+        0.1338795532372776,
+        -0.9709455353451573
+      ],
+      [
+        -0.9776682216339071,
+        0.04317278611409396,
+        0.2056719692771501
+      ],
+      [
+        0.06945369528614681,
+        0.9900567538096663,
+        0.12232664651238202
+      ]
+    ],
+    "R_cam_imu_source": "estimated (VO vs gyro rotations)",
+    "R_cam_imu_fit": {
+      "pairs_used": 47,
+      "median_residual_deg": 2.0161780225893837,
+      "rms_residual_deg": 3.5245814447777533
+    },
+    "imu_usable": true,
+    "vo_methods": {
+      "rotation-only": 124,
+      "low-parallax": 508,
+      "gyro-rotation + 2-point translation": 317
+    },
+    "gyro_bias": [
+      -0.0032575062462311547,
+      -0.0018590137952261318,
+      -0.0022545853228643246
+    ],
+    "gyro_bias_window_std": 0.01701002190287674,
+    "rejected_detections": {
+      "too_small": 0,
+      "reproj": 554,
+      "pnp_failed": 0
+    },
+    "timings": {
+      "marker_detection_s": 20.86,
+      "visual_odometry_s": 16.38,
+      "imu_s": 28.08,
+      "frontend_total_s": 84.42
+    },
+    "vo_edges": 949,
+    "vo_failed": 825,
+    "vo_low_parallax": 632,
+    "vo_imu_rotation_disagreement_deg_median": 0.24560708950923424
+  },
+  "frames": 3036,
+  "frames_with_detection": 477,
+  "detections_total": 512,
+  "detections_per_marker": {
+    "0": 47,
+    "1": 164,
+    "2": 29,
+    "3": 145,
+    "4": 10,
+    "5": 117
+  },
+  "graph": {
+    "mode": "anchored",
+    "success": false,
+    "message": "The maximum number of function evaluations is exceeded.",
+    "nfev": 840,
+    "cost_initial": 14486437.685999654,
+    "cost_final": 914.4326818144244,
+    "whitened_rms_initial": {
+      "vo_rot": 0.8035154538258477,
+      "vo_trans": 3.448742666258128e-13,
+      "imu_rot": 5.0128962642884025e-12,
+      "accel_speed": 2.2295600891793668,
+      "speed_smooth": 0.0,
+      "speed_prior": 0.0,
+      "gravity": 1.4313129079094715,
+      "marker": 164.98993578431447
+    },
+    "whitened_rms_final": {
+      "vo_rot": 0.7281853889169787,
+      "vo_trans": 0.2799216362793279,
+      "imu_rot": 0.5699712390748601,
+      "accel_speed": 0.15466731650216228,
+      "speed_smooth": 0.0764421448326631,
+      "speed_prior": 0.11174722176364267,
+      "gravity": 0.4416130003754583,
+      "marker": 0.8191464073183294
+    },
+    "keyframes": 950,
+    "edges": 949,
+    "free_markers": 0,
+    "fixed_markers": 6,
+    "marker_observations": 152,
+    "marker_observations_used": 109,
+    "outliers_dropped": [
+      {
+        "t": 51.893792000000005,
+        "id": 1,
+        "rot_dev_deg": 27.4,
+        "stage": "pre-gate"
+      },
+      {
+        "t": 28.837187,
+        "id": 3,
+        "rot_dev_deg": 29.5,
+        "stage": "pre-gate"
+      },
+      {
+        "t": 30.040498000000003,
+        "id": 3,
+        "rot_dev_deg": 35.9,
+        "stage": "pre-gate"
+      },
+      {
+        "t": 31.243362,
+        "id": 3,
+        "rot_dev_deg": 27.5,
+        "stage": "pre-gate"
+      },
+      {
+        "t": 50.089719,
+        "id": 5,
+        "rot_dev_deg": 27.7,
+        "stage": "pre-gate"
+      },
+      {
+        "t": 51.893792000000005,
+        "id": 5,
+        "rot_dev_deg": 27.3,
+        "stage": "pre-gate"
+      },
+      {
+        "t": 9.623800000000001,
+        "id": 1,
+        "chi2": 24.6,
+        "stage": "chi2"
+      },
+      {
+        "t": 28.637232,
+        "id": 3,
+        "chi2": 24.8,
+        "stage": "chi2"
+      },
+      {
+        "t": 28.637232,
+        "id": 2,
+        "chi2": 48.0,
+        "stage": "chi2"
+      },
+      {
+        "t": 28.73721,
+        "id": 3,
+        "chi2": 24.4,
+        "stage": "chi2"
+      },
+      {
+        "t": 28.837187,
+        "id": 2,
+        "chi2": 48.9,
+        "stage": "chi2"
+      },
+      {
+        "t": 29.438843000000002,
+        "id": 3,
+        "chi2": 23.6,
+        "stage": "chi2"
+      },
+      {
+        "t": 29.739671,
+        "id": 3,
+        "chi2": 102.9,
+        "stage": "chi2"
+      },
+      {
+        "t": 30.642154,
+        "id": 2,
+        "chi2": 59.4,
+        "stage": "chi2"
+      },
+      {
+        "t": 30.742132,
+        "id": 2,
+        "chi2": 51.6,
+        "stage": "chi2"
+      },
+      {
+        "t": 30.842109,
+        "id": 2,
+        "chi2": 71.6,
+        "stage": "chi2"
+      },
+      {
+        "t": 41.267972,
+        "id": 4,
+        "chi2": 57.3,
+        "stage": "chi2"
+      },
+      {
+        "t": 41.468375,
+        "id": 4,
+        "chi2": 70.2,
+        "stage": "chi2"
+      },
+      {
+        "t": 51.693836000000005,
+        "id": 5,
+        "chi2": 32.7,
+        "stage": "chi2"
+      },
+      {
+        "t": 51.793814000000005,
+        "id": 1,
+        "chi2": 38.0,
+        "stage": "chi2"
+      },
+      {
+        "t": 52.796275,
+        "id": 5,
+        "chi2": 158.3,
+        "stage": "chi2"
+      },
+      {
+        "t": 52.997125000000004,
+        "id": 5,
+        "chi2": 57.9,
+        "stage": "chi2"
+      },
+      {
+        "t": 53.597886,
+        "id": 5,
+        "chi2": 33.7,
+        "stage": "chi2"
+      },
+      {
+        "t": 53.698758000000005,
+        "id": 5,
+        "chi2": 71.2,
+        "stage": "chi2"
+      },
+      {
+        "t": 76.72204,
+        "id": 3,
+        "chi2": 37.7,
+        "stage": "chi2"
+      },
+      {
+        "t": 78.592765,
+        "id": 2,
+        "chi2": 35.3,
+        "stage": "chi2"
+      },
+      {
+        "t": 78.592765,
+        "id": 3,
+        "chi2": 26.3,
+        "stage": "chi2"
+      },
+      {
+        "t": 78.69319,
+        "id": 2,
+        "chi2": 49.5,
+        "stage": "chi2"
+      },
+      {
+        "t": 78.89359300000001,
+        "id": 3,
+        "chi2": 98.7,
+        "stage": "chi2"
+      },
+      {
+        "t": 79.094442,
+        "id": 3,
+        "chi2": 54.8,
+        "stage": "chi2"
+      },
+      {
+        "t": 79.59522600000001,
+        "id": 3,
+        "chi2": 34.6,
+        "stage": "chi2"
+      },
+      {
+        "t": 79.695651,
+        "id": 3,
+        "chi2": 45.5,
+        "stage": "chi2"
+      },
+      {
+        "t": 80.09690400000001,
+        "id": 3,
+        "chi2": 27.1,
+        "stage": "chi2"
+      },
+      {
+        "t": 80.397732,
+        "id": 3,
+        "chi2": 54.7,
+        "stage": "chi2"
+      },
+      {
+        "t": 86.311628,
+        "id": 4,
+        "chi2": 57.0,
+        "stage": "chi2"
+      },
+      {
+        "t": 86.512478,
+        "id": 4,
+        "chi2": 104.8,
+        "stage": "chi2"
+      },
+      {
+        "t": 95.835458,
+        "id": 5,
+        "chi2": 36.4,
+        "stage": "chi2"
+      },
+      {
+        "t": 96.83792000000001,
+        "id": 5,
+        "chi2": 148.3,
+        "stage": "chi2"
+      },
+      {
+        "t": 96.937898,
+        "id": 5,
+        "chi2": 51.1,
+        "stage": "chi2"
+      },
+      {
+        "t": 97.33870300000001,
+        "id": 5,
+        "chi2": 55.1,
+        "stage": "chi2"
+      },
+      {
+        "t": 97.439575,
+        "id": 5,
+        "chi2": 46.3,
+        "stage": "chi2"
+      },
+      {
+        "t": 98.542015,
+        "id": 5,
+        "chi2": 27.5,
+        "stage": "chi2"
+      },
+      {
+        "t": 98.641992,
+        "id": 5,
+        "chi2": 30.3,
+        "stage": "chi2"
+      }
+    ],
+    "speed_mean_mps": 0.5023730408901128,
+    "optimisation_s": 105.02
+  },
+  "total_runtime_s": 105.35
+}

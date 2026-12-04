@@ -1,0 +1,308 @@
+{
+  "run": "E3_loop_run1",
+  "experiment": "E3",
+  "synthetic": false,
+  "modes": {
+    "baseline": {
+      "keyframes": 950,
+      "alignment": "Sim(3) on waypoints (baseline best case)",
+      "alignment_scale": 0.4037,
+      "error_dims": "horizontal (x, y)",
+      "waypoints": [
+        {
+          "name": "WP0",
+          "t_s": 7.04,
+          "err_m": 2.1685
+        },
+        {
+          "name": "WP1",
+          "t_s": 19.65,
+          "err_m": 1.4709
+        },
+        {
+          "name": "WP2",
+          "t_s": 25.35,
+          "err_m": 1.7792
+        },
+        {
+          "name": "WP3",
+          "t_s": 36.09,
+          "err_m": 1.7028
+        },
+        {
+          "name": "WP0b",
+          "t_s": 44.75,
+          "err_m": 1.5855
+        },
+        {
+          "name": "WP1b",
+          "t_s": 57.35,
+          "err_m": 1.8903
+        },
+        {
+          "name": "WP2b",
+          "t_s": 61.93,
+          "err_m": 1.9529
+        },
+        {
+          "name": "WP3b",
+          "t_s": 71.28,
+          "err_m": 0.9257
+        },
+        {
+          "name": "WP0_end",
+          "t_s": 82.81,
+          "err_m": 1.229
+        }
+      ],
+      "rmse_m": 1.6733,
+      "mean_err_m": 1.6339,
+      "max_err_m": 2.1685,
+      "endpoint_err_m": 1.229,
+      "path_length_m": 19.328,
+      "drift_per_m": 0.0636,
+      "sim3_scale_needed": 0.4037,
+      "revisit_discrepancy_m": {
+        "1": 1.9509,
+        "0": 1.1899,
+        "2": 0.7476,
+        "3": 0.8474,
+        "4": 0.5414,
+        "5": 0.6627
+      },
+      "revisit_discrepancy_max_m": 1.9509,
+      "runtime_s": 146.65,
+      "optimiser_converged": false,
+      "outliers_dropped": 0
+    },
+    "slam": {
+      "keyframes": 950,
+      "alignment": "SE(3) on 6 surveyed markers",
+      "alignment_scale": 1.0,
+      "error_dims": "horizontal (x, y)",
+      "waypoints": [
+        {
+          "name": "WP0",
+          "t_s": 7.04,
+          "err_m": 0.5621
+        },
+        {
+          "name": "WP1",
+          "t_s": 19.65,
+          "err_m": 1.1619
+        },
+        {
+          "name": "WP2",
+          "t_s": 25.35,
+          "err_m": 1.8603
+        },
+        {
+          "name": "WP3",
+          "t_s": 36.09,
+          "err_m": 1.9388
+        },
+        {
+          "name": "WP0b",
+          "t_s": 44.75,
+          "err_m": 1.9814
+        },
+        {
+          "name": "WP1b",
+          "t_s": 57.35,
+          "err_m": 2.8946
+        },
+        {
+          "name": "WP2b",
+          "t_s": 61.93,
+          "err_m": 3.1351
+        },
+        {
+          "name": "WP3b",
+          "t_s": 71.28,
+          "err_m": 3.0574
+        },
+        {
+          "name": "WP0_end",
+          "t_s": 82.81,
+          "err_m": 2.3288
+        }
+      ],
+      "rmse_m": 2.2556,
+      "mean_err_m": 2.1023,
+      "max_err_m": 3.1351,
+      "endpoint_err_m": 2.3288,
+      "path_length_m": 19.328,
+      "drift_per_m": 0.1205,
+      "sim3_scale_needed": 0.8208,
+      "marker_err_m": {
+        "0": 0.4158,
+        "1": 0.5282,
+        "2": 0.3859,
+        "3": 0.5121,
+        "4": 0.5317,
+        "5": 0.7654
+      },
+      "marker_err_mean_m": 0.5232,
+      "revisit_discrepancy_m": {
+        "1": 0.0867,
+        "0": 0.0093,
+        "2": 0.0097,
+        "3": 0.0015,
+        "4": 0.0625,
+        "5": 0.004
+      },
+      "revisit_discrepancy_max_m": 0.0867,
+      "marker_residual_trans_m_mean": 0.0042,
+      "marker_residual_rot_deg_mean": 4.384,
+      "marker_observations_rejected": 31,
+      "runtime_s": 184.69,
+      "optimiser_converged": false,
+      "outliers_dropped": 31
+    },
+    "anchored": {
+      "keyframes": 950,
+      "alignment": "none (map in room frame)",
+      "alignment_scale": 1.0,
+      "error_dims": "horizontal (x, y)",
+      "waypoints": [
+        {
+          "name": "WP0",
+          "t_s": 7.04,
+          "err_m": 0.3236
+        },
+        {
+          "name": "WP1",
+          "t_s": 19.65,
+          "err_m": 0.8673
+        },
+        {
+          "name": "WP2",
+          "t_s": 25.35,
+          "err_m": 1.5126
+        },
+        {
+          "name": "WP3",
+          "t_s": 36.09,
+          "err_m": 2.1943
+        },
+        {
+          "name": "WP0b",
+          "t_s": 44.75,
+          "err_m": 2.0764
+        },
+        {
+          "name": "WP1b",
+          "t_s": 57.35,
+          "err_m": 3.2551
+        },
+        {
+          "name": "WP2b",
+          "t_s": 61.93,
+          "err_m": 3.6862
+        },
+        {
+          "name": "WP3b",
+          "t_s": 71.28,
+          "err_m": 3.391
+        },
+        {
+          "name": "WP0_end",
+          "t_s": 82.81,
+          "err_m": 2.7551
+        }
+      ],
+      "rmse_m": 2.4843,
+      "mean_err_m": 2.2291,
+      "max_err_m": 3.6862,
+      "endpoint_err_m": 2.7551,
+      "path_length_m": 19.328,
+      "drift_per_m": 0.1425,
+      "sim3_scale_needed": 0.5669,
+      "revisit_discrepancy_m": {
+        "1": 0.228,
+        "0": 0.0432,
+        "2": 0.023,
+        "3": 0.0004,
+        "4": 0.1729,
+        "5": 0.0052
+      },
+      "revisit_discrepancy_max_m": 0.228,
+      "marker_residual_trans_m_mean": 0.0038,
+      "marker_residual_rot_deg_mean": 5.198,
+      "marker_observations_rejected": 43,
+      "relocalization": {
+        "map_source": "survey",
+        "map_markers": 6,
+        "map_markers_recognised": 6,
+        "time_to_first_mapped_marker_s": 0.0,
+        "success": true
+      },
+      "runtime_s": 105.35,
+      "optimiser_converged": false,
+      "outliers_dropped": 43
+    }
+  },
+  "detection": {
+    "frames": 3036,
+    "frames_with_detection": 477,
+    "detection_rate": 0.1571,
+    "mean_detections_per_frame": 0.169,
+    "ambiguous_fraction": 0.0918,
+    "mean_reproj_px": 0.725,
+    "per_marker": {
+      "0": 47,
+      "1": 164,
+      "2": 29,
+      "3": 145,
+      "4": 10,
+      "5": 117
+    },
+    "marker_free_intervals": [
+      {
+        "t_start": 5.08,
+        "t_end": 9.62,
+        "duration_s": 4.54
+      },
+      {
+        "t_start": 15.14,
+        "t_end": 28.6,
+        "duration_s": 13.47
+      },
+      {
+        "t_start": 35.39,
+        "t_end": 37.96,
+        "duration_s": 2.57
+      },
+      {
+        "t_start": 37.99,
+        "t_end": 40.8,
+        "duration_s": 2.81
+      },
+      {
+        "t_start": 41.5,
+        "t_end": 50.02,
+        "duration_s": 8.52
+      },
+      {
+        "t_start": 55.74,
+        "t_end": 65.63,
+        "duration_s": 9.89
+      },
+      {
+        "t_start": 69.24,
+        "t_end": 76.65,
+        "duration_s": 7.42
+      },
+      {
+        "t_start": 80.5,
+        "t_end": 86.31,
+        "duration_s": 5.81
+      },
+      {
+        "t_start": 86.68,
+        "t_end": 95.8,
+        "duration_s": 9.12
+      }
+    ]
+  }
+}

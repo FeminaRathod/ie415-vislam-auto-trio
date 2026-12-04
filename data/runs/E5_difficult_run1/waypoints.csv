@@ -1,0 +1,7 @@
+# waypoint times recovered from stationary gyro intervals
+name,x,y,z,t_s,yaw_deg
+WP0,0.604,0.604,,7.88,
+WP1,3.624,0.604,,19.14,
+WP2,3.624,2.416,,30.29,
+WP3,0.604,2.416,,39.51,
+WP0_end,0.604,0.604,,52.98,
