@@ -1,5 +1,20 @@
 # IE415 — Visual–Inertial SLAM with Fiducial Landmark Anchors
 
+*IE415 · Control of Autonomous Systems · The Auto Trio (Group 10)*
+
+One Android phone, six surveyed ArUco markers, and a factor graph — indoor
+trajectories that are metric, loop-consistent and in room coordinates, with no
+tripod, motion capture or external sensors.
+
+*Headline result: loop-closure discrepancy improves 9.7× in 5 of 5 experiments*
+(mean revisit 1.334 m → 0.137 m). Metric scale to within 2 % from the printed
+marker size alone.
+
+![E1 trajectory, three modes](data/runs/E1_simple_run1/results/plot_topdown.png)
+
+*Baseline drifts and needs a 0.742 Sim(3) scale fitted to ground truth; anchored
+mode comes out at 0.980 — metric, in room coordinates, with no alignment.*
+
 **The Auto Trio** — Sejal Patel (202401155), Purvi Nakum (202401172), Femina Rathod (202401457)
 
 An Android phone records video, gyroscope and accelerometer data while a person walks through a room
